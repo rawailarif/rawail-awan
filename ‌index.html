@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramadan Celebration</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+height:100vh;
+overflow:hidden;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#1c1c1c);
+background-size:400% 400%;
+animation:gradient 15s ease infinite;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* Floating Stickers */
+.sticker{
+position:absolute;
+font-size:35px;
+animation:float 7s infinite ease-in-out;
+opacity:0.8;
+}
+@keyframes float{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-25px);}
+100%{transform:translateY(0px);}
+}
+.st1{top:10%;left:10%;}
+.st2{top:20%;right:15%;}
+.st3{bottom:15%;left:20%;}
+.st4{bottom:10%;right:20%;}
+.st5{top:50%;left:5%;}
+
+/* Glass Card */
+.card{
+background:rgba(255,255,255,0.08);
+padding:50px;
+border-radius:25px;
+backdrop-filter:blur(20px);
+box-shadow:0 10px 40px rgba(0,0,0,0.6);
+max-width:700px;
+transition:0.6s;
+}
+
+h1{
+font-family:'Playfair Display',serif;
+font-size:50px;
+margin-bottom:15px;
+}
+
+.subtitle{
+font-size:18px;
+opacity:0.8;
+margin-bottom:25px;
+}
+
+button{
+padding:14px 40px;
+font-size:17px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+background:linear-gradient(45deg,#ff9a9e,#fad0c4);
+color:black;
+font-weight:600;
+transition:0.4s;
+margin-top:15px;
+}
+button:hover{
+transform:scale(1.1);
+box-shadow:0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* Second Page */
+.page2,.page3{
+position:absolute;
+width:100%;
+height:100%;
+display:none;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:20px;
+text-align:center;
+}
+
+.dedication{
+font-family:'Great Vibes',cursive;
+font-size:28px;
+color:#ffd369;
+margin-bottom:15px;
+}
+
+.love-text{
+max-width:800px;
+font-size:20px;
+line-height:1.7;
+margin-top:20px;
+}
+
+.page3 h2{
+font-size:60px;
+color:#ffcc70;
+font-family:'Playfair Display',serif;
+animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(-30px);}
+to{opacity:1;transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Stickers -->
+<div class="sticker st1">🌙</div>
+<div class="sticker st2">⭐</div>
+<div class="sticker st3">🕌</div>
+<div class="sticker st4">💖</div>
+<div class="sticker st5">✨</div>
+
+<!-- PAGE 1 -->
+<div class="card page1">
+<h1>It’s Time To Celebrate</h1>
+<p class="subtitle">A special Ramadan surprise filled with love, blessings and happiness ✨</p>
+<p>Let’s start this beautiful journey together and celebrate the most peaceful and blessed month with joy and affection 💕</p>
+<button onclick="showPage2()">Let’s Celebrate</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page2" id="page2">
+<div class="dedication">By Rawail To His Beautiful Wife 💕</div>
+<h1>🌙 Happy Ramadan Madam Ji 🌙</h1>
+<p class="love-text">
+My love ❤️, this Ramadan I pray that Allah fills your life with endless happiness, peace and success 🤲✨. 
+May every sehri and iftar bring us closer together, may every dua we make be accepted 💫, and may our bond grow stronger with every passing day 💖. 
+You are the most beautiful blessing in my life 🌹, and I am grateful for you every single day. 
+May this Ramadan bring light into our hearts 🕊️, barakah into our home 🏡, and countless reasons to smile 😊. 
+Stay happy, stay blessed, and always remember that you are deeply loved beyond words 💕🌙✨.
+</p>
+<button onclick="showPage3()">Next Surprise</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page3" id="page3">
+<h2>Maza Kre 💕✨</h2>
+</div>
+
+<script>
+function showPage2(){
+document.querySelector('.page1').style.display="none";
+document.getElementById('page2').style.display="flex";
+}
+function showPage3(){
+document.getElementById('page2').style.display="none";
+document.getElementById('page3').style.display="flex";
+}
+</script>
+
+</body>
+</html>
